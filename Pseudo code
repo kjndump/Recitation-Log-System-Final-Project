@@ -1,0 +1,95 @@
+The system works by following a sequence of processes inside one menu-driven program.
+
+Explanation of How It Works?
+
+1. Start Program
+- The system begins running.
+
+2. Display Menu
+- The program shows the available options:
+ ● Add Record
+ ● View Records
+ ● Delete Record
+ ● Exit
+
+3. Input Choice
+- The user selects an option from the menu.
+ 
+4. Add Record:
+   ● If the user chooses Add Record:
+     - The program asks for the student name, section, subject, and score.
+     - The information is saved into a text file.
+
+ 5. View Record:
+   ● If the user chooses View Records:
+      - The program opens the saved file.
+      - All stored recitation records are displayed on the screen.
+
+6. Delete Record:
+   ● If the user chooses Delete Record:
+     - The program displays all records.
+     - The user selects which record to remove.
+     - The chosen record is deleted and the file is updated.
+
+7. Exit Program:
+   ● If the user selects Exit:
+     - The system stops running and closes the program.
+
+The process repeats continuously until the user chooses the Exit option.
+
+
+
+
+VISUAL:
+
+
+```text
++----------------------+
+|        START         |
++----------------------+
+
+           ↓
+
++----------------------+
+|     DISPLAY MENU     |
++----------------------+
+
+           ↓
+
++----------------------+
+|     INPUT CHOICE     |
++----------------------+
+
+           ↓
+
++----------------------+
+|      ADD RECORD      |
+|  Save student data   |
++----------------------+
+
+           ↓
+
++----------------------+
+|     VIEW RECORDS     |
+| Display saved data   |
++----------------------+
+
+           ↓
+
++----------------------+
+|     DELETE RECORD    |
+| Remove chosen data   |
++----------------------+
+
+           ↓
+
++----------------------+
+|     EXIT PROGRAM     |
++----------------------+
+
+           ↓
+
++----------------------+
+|         STOP         |
++----------------------+
+```
