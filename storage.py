@@ -7,8 +7,7 @@ def save_record(record):
 
 
 def load_records():
-    try:
-        with open(FILE_NAME, "r") as file:
-            return file.readlines()
-    except FileNotFoundError:
-        return []
+    file = open(FILE_NAME, "r")
+    records = file.readlines()
+    file.close()
+    return records
