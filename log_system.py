@@ -13,7 +13,7 @@ def view_records():
         print("No records found.")
         return
 
-    print("\n=== RECITATION RECORDS ===")
+    print(" === RECITATION RECORDS ===")
 
     for record in records:
         print(record.strip())

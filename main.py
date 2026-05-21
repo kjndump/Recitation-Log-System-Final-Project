@@ -3,7 +3,7 @@ from log_system import add_record, view_records
 
 def menu():
     while True:
-        print("\n=== RECITATION LOG SYSTEM ===")
+        print(" === RECITATION LOG SYSTEM ===")
         print("1. Add Record")
         print("2. View Records")
         print("3. Exit")
