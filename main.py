@@ -13,9 +13,11 @@ def menu():
         if choice == "1":
             student_name = input("Enter student name: ")
             subject = input("Enter subject: ")
+            topic = input("Enter topic:")
             score = input("Enter recitation score: ")
+            date = input("Enter Date:")
 
-            add_record(student_name, subject, score)
+            add_record(student_name, subject, topic, score, date)
             print("Record added successfully!")
 
         elif choice == "2":

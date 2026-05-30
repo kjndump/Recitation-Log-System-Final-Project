@@ -1,8 +1,8 @@
 from storage import save_record, load_records
 
 
-def add_record(student_name, subject, score):
-    record = f"Student: {student_name} | Subject: {subject} | Score: {score}"
+def add_record(student_name, subject, topic, score, date):
+    record = f"Student: {student_name} | Subject: {subject} | Topic:{topic} | Score: {score} | Date:{date}"
     save_record(record)
 
 
