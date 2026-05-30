@@ -1,3 +1,0 @@
-Student: kai | Subject: programming | Score: 15
-Student: kai | Subject: programming | Score: 15
-Student:  | Subject:  | Score: 
